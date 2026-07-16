@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useResponsive } from './useResponsive'
 
+const RAILWAY_STORY = 'https://library-assistant-production-402c.up.railway.app'
+
 const STORY_API = 'https://library-assistant-production-402c.up.railway.app'
 
 const COVER_STYLES = {
